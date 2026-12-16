@@ -1,0 +1,17 @@
+%0 Journal Article
+%A 张三
+%A 李四
+%+ 某某大学;
+%T 日本立法话语研究
+%J 日语学习与研究
+%D 2020
+%N 03
+%P 1-10
+%W CNKI
+
+%0 Journal Article
+%A 吴十
+%T 日本消费者契约法的修改
+%J 法学研究
+%P 1-15
+%W CNKI

@@ -1,0 +1,8 @@
+SrcDatabase-来源库: 期刊
+Title-题名: 日本立法话语研究
+Author-作者: 张三;李四
+Source-文献来源: 日语学习与研究
+PubTime-发表时间: 2020-06-15
+Year-年: 2020
+Period-期: 03
+PageCount-页码: 1-10

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "verify-refs-zhja",
+  "description": "核验中文、日文、英文参考文献与脚注 / Citation audit for Chinese, Japanese and English references",
+  "owner": { "name": "AgathonYin" },
+  "plugins": [
+    {
+      "name": "verify-refs",
+      "description": "核对参考文献是否存在、著录是否准确，支持中日英文献和知网导出题录",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/verify-refs"]
+    }
+  ]
+}

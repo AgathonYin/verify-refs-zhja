@@ -1,0 +1,33 @@
+RT Journal Article
+SR 1
+A1 张三;李四
+AD 某某大学;
+T1 日本立法话语研究
+JF 日语学习与研究
+YR 2020
+IS 03
+OP 1-10+127
+AB 摘要第一行
+IS 这一行是摘要里的干扰内容
+DS CNKI
+LK https://link.cnki.net/doi/10.0000/j.cnki.x.2020.03.001
+
+RT Dissertation/Thesis
+SR 1
+A1赵六
+A3 某导师
+PB 某某大学
+T1 灵感商法规制研究
+CL 硕士
+YR 2018
+DS CNKI
+
+RT Journal Article
+SR 1
+A1 周九
+T1 国会审议中的模糊表达
+JF 日语学习与研究
+YR 2021
+IS 04
+OP 33-45
+DS CNKI

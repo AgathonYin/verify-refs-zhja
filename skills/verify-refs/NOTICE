@@ -1,0 +1,7 @@
+This skill is derived from Aperivue/verify-refs (MIT), commit b938d44.
+https://github.com/Aperivue/verify-refs
+
+scripts/data/han_fold.json is derived from the OpenCC dictionaries
+TSCharacters, STCharacters and JPVariants (Apache License 2.0; see
+LICENSE-APACHE-2.0.txt). The entries were merged into equivalence groups.
+https://github.com/BYVoid/OpenCC

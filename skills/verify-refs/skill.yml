@@ -1,0 +1,7 @@
+schema_version: 2
+name: verify-refs
+version: 2.1.0
+derived_from: https://github.com/Aperivue/verify-refs (b938d44, MIT)
+inputs: [docx, md, txt, bib, tsv]
+outputs: [qc/reference_audit.json, qc/reference_audit.md, qc/reference_queries.json]
+deterministic_scripts: [scripts/verify_refs.py, scripts/refparse.py, scripts/records.py, scripts/verify_cli.sh]

@@ -1,0 +1,145 @@
+[
+ {
+  "source": "jstage",
+  "by": "search",
+  "url": "https://www.jstage.jst.go.jp/article/jsik/7/1/7_KJ00004627627/_article/-char/ja/",
+  "outcome": "found",
+  "titles": [
+   "国会会議録フルテキストデータベース"
+  ],
+  "authors": [
+   [
+    "大山 英久"
+   ]
+  ],
+  "year": "1997",
+  "containers": [
+   "情報知識学会誌",
+   "Joho Chishiki Gakkaishi"
+  ],
+  "volume": "7",
+  "issue": "1",
+  "pages": "19-26",
+  "doi": "10.2964/jsik_KJ00004627627",
+  "ref_id": "ref_1"
+ },
+ {
+  "source": "jstage",
+  "by": "search",
+  "url": "https://www.jstage.jst.go.jp/article/jsik/7/1/7_KJ00004627627/_article/-char/ja/",
+  "outcome": "found",
+  "titles": [
+   "国会会議録フルテキストデータベース"
+  ],
+  "authors": [
+   [
+    "大山 英久"
+   ]
+  ],
+  "year": "1997",
+  "containers": [
+   "情報知識学会誌",
+   "Joho Chishiki Gakkaishi"
+  ],
+  "volume": "7",
+  "issue": "1",
+  "pages": "19-26",
+  "doi": "10.2964/jsik_KJ00004627627",
+  "ref_id": "ref_2"
+ },
+ {
+  "source": "jstage",
+  "by": "search",
+  "url": "https://www.jstage.jst.go.jp/article/jsik/7/1/7_KJ00004627627/_article/-char/ja/",
+  "outcome": "found",
+  "titles": [
+   "国会会議録フルテキストデータベース"
+  ],
+  "authors": [
+   [
+    "大山 英久"
+   ]
+  ],
+  "year": "1997",
+  "containers": [
+   "情報知識学会誌",
+   "Joho Chishiki Gakkaishi"
+  ],
+  "volume": "7",
+  "issue": "1",
+  "pages": "19-26",
+  "doi": "10.2964/jsik_KJ00004627627",
+  "ref_id": "ref_7"
+ },
+ {
+  "ref_id": "ref_3",
+  "source": "crossref",
+  "by": "doi",
+  "url": "https://api.crossref.org/works/10.1038/nature14539",
+  "titles": [
+   "Deep learning"
+  ],
+  "authors": [
+   [
+    "LeCun",
+    "Bengio",
+    "Hinton"
+   ]
+  ],
+  "year": "2015",
+  "containers": [
+   "Nature"
+  ],
+  "volume": "521",
+  "issue": "7553",
+  "pages": "436-444",
+  "doi": "10.1038/nature14539"
+ },
+ {
+  "ref_id": "ref_4",
+  "source": "crossref",
+  "by": "doi",
+  "url": "https://api.crossref.org/works/10.1080/19460171.2013.798239",
+  "titles": [
+   "Critical discourse analysis and critical policy studies"
+  ],
+  "authors": [
+   [
+    "Fairclough"
+   ]
+  ],
+  "year": "2013",
+  "containers": [
+   "Critical Policy Studies"
+  ],
+  "volume": "7",
+  "issue": "2",
+  "pages": "177-197",
+  "doi": "10.1080/19460171.2013.798239"
+ },
+ {
+  "ref_id": "ref_5",
+  "source": "crossref",
+  "by": "doi",
+  "url": "https://api.crossref.org/works/10.1177/0957926599999999",
+  "outcome": "not_found"
+ },
+ {
+  "ref_id": "ref_5",
+  "source": "doi.org",
+  "by": "doi",
+  "url": "https://doi.org/api/handles/10.1177/0957926599999999",
+  "outcome": "not_found"
+ },
+ {
+  "ref_id": "ref_6",
+  "source": "web:aisixiang",
+  "url": "https://www.aisixiang.com/data/4756.html",
+  "titles": [
+   "法律程序的意义"
+  ],
+  "authors": [
+   "季卫东"
+  ]
+ }
+]
